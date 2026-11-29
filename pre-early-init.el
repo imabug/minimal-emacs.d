@@ -2,8 +2,6 @@
 (setq debug-on-error t)
 
 (add-to-list 'custom-theme-load-path "~/.config/emacs/themes")
-(load-theme 'tron-legacy t)
-(setq tron-legacy-theme-vivid-cursor t)
 
 ;; Set frame transparency
 (set-frame-parameter nil 'alpha-background 85)

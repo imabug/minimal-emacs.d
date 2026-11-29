@@ -104,6 +104,8 @@
 (column-number-mode 1)                            ; Show column numbers
 (show-paren-mode 1)                               ; Highlight matching parens
 (global-display-line-numbers-mode 1)
+(load-theme 'tron-legacy t)
+(setq tron-legacy-theme-vivid-cursor t)
 
 ;; The Emacs server allows external programs such as `emacsclient' to connect to
 ;; a single running instance of Emacs. This makes it possible to open files in
