@@ -1,13 +1,10 @@
-# *minimal-emacs.d* - A Customizable Emacs `init.el` and `early-init.el` for Better Defaults and Optimized Startup
+# *minimal-emacs.d* - A Lightweight Emacs base (`init.el` and `early-init.el`) that provides better defaults and an optimized startup for building your own Emacs configuration
 ![Build Status](https://github.com/jamescherti/minimal-emacs.d/actions/workflows/ci.yml/badge.svg)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 ![](https://jamescherti.com/misc/made-for-gnu-emacs.svg)
 
-- Git repository: [minimal-emacs.d](https://github.com/jamescherti/minimal-emacs.d)
 - Author: [James Cherti](https://www.jamescherti.com/)
 - License: GPL 3.0 or later
-
-## Introduction
 
 The [minimal-emacs.d](https://github.com/jamescherti/minimal-emacs.d) project is a **fast and lightweight** minimal Emacs starter kit (`init.el` and `early-init.el`) that **gives you full control over your configuration**. It provides better defaults, an optimized startup, and a clean foundation for building your own vanilla Emacs setup.
 
@@ -2855,7 +2852,7 @@ The minimal-emacs.d base provides a sensible foundation for your personal config
 - **Optimized File Handlers:** Defers garbage collection during startup to reduce load times, restoring it to a standard threshold once Emacs is ready.
 - **Process Throughput:** Increases the chunk size for reading from processes to speed up external tool interactions.
 - **Compiled File Preference:** Instructs Emacs to prioritize loading newer byte-compiled files.
-- **Optimized Text Rendering:** Disables font compacting during startup to reduce memory usage and speed up initialization.
+- **Optimized Text Rendering:** Prevents Emacs from compacting font caches during interactive sessions, improving rendering performance.
 - **Silent Boot Sequence:** Removes the GNU Emacs startup message, unsets OS-irrelevant command line options, and defers toolbar setup.
 
 ### Native Compilation and Byte Compilation
@@ -2893,7 +2890,7 @@ The minimal-emacs.d base provides a sensible foundation for your personal config
 
 - **Modern Splits:** Favors vertical window splits over horizontal ones.
 - **Ediff Optimization:** Configures Ediff to use a single frame and split windows horizontally.
-- **Dired Mastery:** Enables `dired-dwim-target` for easier file operations between panes. Auto-updates Dired buffers and cleans up deleted directories silently.
+- **Dired Mastery:** Auto-updates Dired buffers and cleans up deleted directories silently.
 - **Window Dividers:** Uses minimalistic window dividers and sets default fringe widths.
 
 ### Security, Stability, and Customizable Initialization
