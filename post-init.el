@@ -728,6 +728,23 @@
   (php-mode . flymake-phpstan-turn-on)
   (php-ts-mode . flymake-phpstan-turn-on))
 
+;; Advent of Code mode
+(use-package advent-mode
+  :vc (:url "https://github.com/vkazanov/advent-mode")
+  :custom
+  ;; REQUIRED: where your AoC solutions live
+  (advent-root-dir "~/workspace/AoC")
+  ;; OPTIONAL: Copy these into each new day directory (absolute or
+  ;; relative to advent-root-dir)
+  ;; (advent-new-files '("solution.py" "aoc.py"))
+  ;; OPTIONAL: prefix key for all Advent Mode commands
+  (advent-keymap-prefix "C-c a")
+  :config
+  ;; Enable advent-mode when possible in files under advent-root-dir.
+  ;; Otherwise, advent-mode can be enabled locally using
+  ;; .dir-locals.el.
+  (global-advent-mode 1))
+
 ;; Define a minor mode to hold some of my keybindings
 (define-minor-mode em-keymaps-mode
   "Personal keybindings."
